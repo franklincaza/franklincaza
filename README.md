@@ -26,7 +26,8 @@ Certs         Microsoft PL-900 · Microsoft PL-400
 |---------|-------------|-------|------|
 | [ValkyrieBI](https://www.valkyriebi.com) | Power BI report distribution for B2B — no Pro licenses needed | Python · Azure · Power BI Embedded | SaaS |
 | [PyDian](https://github.com/Fofimatic/PyDian) | Python library for electronic invoicing in Colombia — DIAN standard: XML UBL 2.1, digital signature, SOAP & validation. MIT license, commercial use free | Python · FastAPI · lxml · zeep · cryptography | Open Source |
-[AgentBI](https://github.com/franklincaza/AgentBI) | Agentic monitor that auto-detects stale or failed Power BI datasets and triggers refreshes — no manual intervention needed | Python · FastAPI · Azure AD · Power BI REST API · Ollama · LangChain · MCP | Open Source |
+| [AgentBI](https://github.com/franklincaza/AgentBI) | Agentic monitor that auto-detects stale or failed Power BI datasets and triggers refreshes — no manual intervention needed | Python · FastAPI · Azure AD · Power BI REST API · Ollama · LangChain · MCP | Open Source |
+| [apa-unad-skill](https://github.com/franklincaza/apa-unad-skill) | Claude Code / Claude Desktop skill that turns drafts, notes or messy .docx files into submission-ready Word papers — APA 7th ed. + UNAD template, auto-sorted references and citation checks | JavaScript · Node.js · docx · Claude Skills | Open Source |
 | [GelDoor](https://github.com/franklincaza/GelDoor) | Multi-company financial management web app: invoicing, costs, debt tracking, quotes, and reporting | React 19 · TypeScript · Vite · Tailwind · Supabase | SaaS |
 | [MonitorBI](https://github.com/franklincaza/MonitorBI) | Automatically monitors BI report locations on a remote server via SSH — detects stale files, triggers `.bat` remediation scripts, and exposes everything as a REST API and MCP server for AI agents | Python · Flask · SQLite · Paramiko · FastMCP | Open Source |
 | [Fofigest](https://github.com/franklincaza/Fofigest) | Sistema inteligente de gestión de proyectos y tareas — control de horas, tablero Kanban, Gantt interactivo y reportes avanzados | Python · Flask · SQLAlchemy · Plotly · PostgreSQL | Open Source |
@@ -54,6 +55,7 @@ Certs         Microsoft PL-900 · Microsoft PL-400
 
 | Company | Role | Period |
 |---------|------|--------|
+| **NTT DATA** | Python / AI Developer | 2026–present |
 | **Comunit** | Solutions Architect · AI/Python International Trainer | Current |
 | **Thinkus / SoftwareOne** | Power Platform Consultant *(Ecopetrol)* | 2022–2023 |
 | **Practia Global** | RPA Developer *(Chile · Peru · Guatemala)* | 2020–2022 |
